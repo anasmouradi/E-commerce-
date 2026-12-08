@@ -1,0 +1,20 @@
+﻿# Java / Maven
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Next.js
+frontend/nextjs-app/node_modules/
+frontend/nextjs-app/.next/
+frontend/nextjs-app/out/
+frontend/nextjs-app/coverage/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
